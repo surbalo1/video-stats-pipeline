@@ -5,3 +5,7 @@ __pycache__/
 .env
 *.parquet
 out/
+
+# Claude Code personal files
+CLAUDE.local.md
+.claude/settings.local.json
